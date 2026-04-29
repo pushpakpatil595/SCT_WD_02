@@ -1,0 +1,21 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #222;
+  color: white;
+  font-family: monospace;
+}
+
+.container {
+  text-align: center;
+}
+
+button {
+  padding: 10px;
+  margin: 10px;
+  background: black;
+  color: white;
+  border: 1px solid white;
+}
